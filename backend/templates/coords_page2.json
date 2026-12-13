@@ -1,0 +1,1855 @@
+{
+ "page_no": 2,
+ "template_width": 960,
+ "template_height": 1280,
+ "questions": [
+  {
+   "question_index": 42,
+   "page_no": 2,
+   "question_code": "16.1",
+   "excel_col": 43,
+   "excel_col_letter": "AQ",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Ders içerikleri güncel ve alanımla ilgilidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 131.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 131.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 131.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 131.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 131.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 43,
+   "page_no": 2,
+   "question_code": "16.2",
+   "excel_col": 44,
+   "excel_col_letter": "AR",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Öğretim elemanlarına ders dışında kolayca ulaşabilirim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 149.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 149.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 149.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 149.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 149.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 44,
+   "page_no": 2,
+   "question_code": "16.3",
+   "excel_col": 45,
+   "excel_col_letter": "AS",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Ders materyalleri çevrim içi olarak zamanında paylaşılır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 168.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 168.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 168.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 168.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 168.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 45,
+   "page_no": 2,
+   "question_code": "16.4",
+   "excel_col": 46,
+   "excel_col_letter": "AT",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Sınav ve ödev yükü dengelidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 186.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 186.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 186.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 186.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 186.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 46,
+   "page_no": 2,
+   "question_code": "16.5",
+   "excel_col": 47,
+   "excel_col_letter": "AU",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Danışmanımdan yeterli rehberlik alırım.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 205.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 205.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 205.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 205.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 205.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 47,
+   "page_no": 2,
+   "question_code": "16.6",
+   "excel_col": 48,
+   "excel_col_letter": "AV",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Seçmeli ders seçenekleri yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 223.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 223.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 223.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 223.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 223.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 48,
+   "page_no": 2,
+   "question_code": "16.7",
+   "excel_col": 49,
+   "excel_col_letter": "AW",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Uygulama ve laboratuvar olanakları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 242.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 242.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 242.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 242.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 242.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 49,
+   "page_no": 2,
+   "question_code": "16.8",
+   "excel_col": 50,
+   "excel_col_letter": "AX",
+   "num_options": 5,
+   "category": "Akademik Deneyim",
+   "question_text": "Aldığım eğitimin kariyerime katkı sağlayacağını düşünüyorum.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 260.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 260.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 260.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 260.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 260.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 50,
+   "page_no": 2,
+   "question_code": "17.1",
+   "excel_col": 51,
+   "excel_col_letter": "AY",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Kampüste kendimi bir topluluğun parçası hissederim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 316.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 316.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 316.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 316.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 316.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 51,
+   "page_no": 2,
+   "question_code": "17.2",
+   "excel_col": 52,
+   "excel_col_letter": "AZ",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Öğrenci kulüplerinin etkinlikleri ilgimi çeker.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 334.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 334.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 334.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 334.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 334.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 52,
+   "page_no": 2,
+   "question_code": "17.3",
+   "excel_col": 53,
+   "excel_col_letter": "BA",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Etkinlik duyurularına kolayca ulaşabilirim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 353.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 353.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 353.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 353.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 353.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 53,
+   "page_no": 2,
+   "question_code": "17.4",
+   "excel_col": 54,
+   "excel_col_letter": "BB",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Kampüste yeni arkadaşlıklar kurmak kolaydır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 371.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 371.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 371.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 371.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 371.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 54,
+   "page_no": 2,
+   "question_code": "17.5",
+   "excel_col": 55,
+   "excel_col_letter": "BC",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Spor ve hobi etkinliklerine katılmak için yeterli fırsat vardır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 390.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 390.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 390.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 390.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 390.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 55,
+   "page_no": 2,
+   "question_code": "17.6",
+   "excel_col": 56,
+   "excel_col_letter": "BD",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Kültür-sanat etkinlikleri yeterli sayıdadır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 408.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 408.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 408.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 408.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 408.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 56,
+   "page_no": 2,
+   "question_code": "17.7",
+   "excel_col": 57,
+   "excel_col_letter": "BE",
+   "num_options": 5,
+   "category": "Sosyal Yaşam",
+   "question_text": "Uluslararası öğrencilerle etkileşim fırsatları vardır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 427.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 427.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 427.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 427.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 427.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 57,
+   "page_no": 2,
+   "question_code": "18.1",
+   "excel_col": 58,
+   "excel_col_letter": "BF",
+   "num_options": 5,
+   "category": "Kütüphane ve Çalışma Alanları",
+   "question_text": "Kütüphanede çalışmak için yeterli yer bulabilirim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 482.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 482.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 482.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 482.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 482.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 58,
+   "page_no": 2,
+   "question_code": "18.2",
+   "excel_col": 59,
+   "excel_col_letter": "BG",
+   "num_options": 5,
+   "category": "Kütüphane ve Çalışma Alanları",
+   "question_text": "Kütüphane çalışma saatleri ihtiyaçlarımı karşılar.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 501.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 501.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 501.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 501.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 501.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 59,
+   "page_no": 2,
+   "question_code": "18.3",
+   "excel_col": 60,
+   "excel_col_letter": "BH",
+   "num_options": 5,
+   "category": "Kütüphane ve Çalışma Alanları",
+   "question_text": "Basılı ve elektronik kaynaklar yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 519.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 519.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 519.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 519.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 519.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 60,
+   "page_no": 2,
+   "question_code": "18.4",
+   "excel_col": 61,
+   "excel_col_letter": "BI",
+   "num_options": 5,
+   "category": "Kütüphane ve Çalışma Alanları",
+   "question_text": "Grup çalışma odaları kolayca rezerve edilebilir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 538.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 538.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 538.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 538.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 538.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 61,
+   "page_no": 2,
+   "question_code": "18.5",
+   "excel_col": 62,
+   "excel_col_letter": "BJ",
+   "num_options": 5,
+   "category": "Kütüphane ve Çalışma Alanları",
+   "question_text": "Çalışma alanları sessiz ve verimlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 556.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 556.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 556.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 556.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 556.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 62,
+   "page_no": 2,
+   "question_code": "18.6",
+   "excel_col": 63,
+   "excel_col_letter": "BK",
+   "num_options": 5,
+   "category": "Kütüphane ve Çalışma Alanları",
+   "question_text": "Sınav dönemlerinde ek çalışma alanları açılır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 575.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 575.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 575.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 575.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 575.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 63,
+   "page_no": 2,
+   "question_code": "19.1",
+   "excel_col": 64,
+   "excel_col_letter": "BL",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "Öğrenci bilgi sistemi kolay kullanılır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 630.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 630.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 630.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 630.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 630.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 64,
+   "page_no": 2,
+   "question_code": "19.2",
+   "excel_col": 65,
+   "excel_col_letter": "BM",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "Ders kaydı işlemleri sorunsuz tamamlanır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 649.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 649.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 649.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 649.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 649.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 65,
+   "page_no": 2,
+   "question_code": "19.3",
+   "excel_col": 66,
+   "excel_col_letter": "BN",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "Üniversitenin mobil uygulaması işlerimi kolaylaştırır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 667.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 667.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 667.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 667.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 667.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 66,
+   "page_no": 2,
+   "question_code": "19.4",
+   "excel_col": 67,
+   "excel_col_letter": "BO",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "Uzaktan eğitim platformu sorunsuz çalışır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 686.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 686.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 686.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 686.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 686.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 67,
+   "page_no": 2,
+   "question_code": "19.5",
+   "excel_col": 68,
+   "excel_col_letter": "BP",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "E-posta ve duyurular zamanında ulaşır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 704.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 704.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 704.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 704.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 704.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 68,
+   "page_no": 2,
+   "question_code": "19.6",
+   "excel_col": 69,
+   "excel_col_letter": "BQ",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "Dijital belge talepleri hızlı sonuçlanır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 723.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 723.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 723.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 723.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 723.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 69,
+   "page_no": 2,
+   "question_code": "19.7",
+   "excel_col": 70,
+   "excel_col_letter": "BR",
+   "num_options": 5,
+   "category": "Dijital Hizmetler",
+   "question_text": "Teknik destek birimi sorunlarımı hızla çözer.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 741.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 741.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 741.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 741.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 741.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 70,
+   "page_no": 2,
+   "question_code": "20.1",
+   "excel_col": 71,
+   "excel_col_letter": "BS",
+   "num_options": 5,
+   "category": "Yemek Hizmetleri",
+   "question_text": "Yemekhane menüsü çeşitlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 797.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 797.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 797.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 797.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 797.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 71,
+   "page_no": 2,
+   "question_code": "20.2",
+   "excel_col": 72,
+   "excel_col_letter": "BT",
+   "num_options": 5,
+   "category": "Yemek Hizmetleri",
+   "question_text": "Yemek fiyatları uygundur.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 815.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 815.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 815.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 815.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 815.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 72,
+   "page_no": 2,
+   "question_code": "20.3",
+   "excel_col": 73,
+   "excel_col_letter": "BU",
+   "num_options": 5,
+   "category": "Yemek Hizmetleri",
+   "question_text": "Yemeklerin kalitesi ve lezzeti iyidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 834.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 834.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 834.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 834.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 834.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 73,
+   "page_no": 2,
+   "question_code": "20.4",
+   "excel_col": 74,
+   "excel_col_letter": "BV",
+   "num_options": 5,
+   "category": "Yemek Hizmetleri",
+   "question_text": "Yemekhanede bekleme süresi makuldür.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 852.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 852.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 852.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 852.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 852.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 74,
+   "page_no": 2,
+   "question_code": "20.5",
+   "excel_col": 75,
+   "excel_col_letter": "BW",
+   "num_options": 5,
+   "category": "Yemek Hizmetleri",
+   "question_text": "Vejetaryen ve özel diyet seçenekleri yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 871.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 871.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 871.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 871.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 871.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 75,
+   "page_no": 2,
+   "question_code": "21.1",
+   "excel_col": 76,
+   "excel_col_letter": "BX",
+   "num_options": 5,
+   "category": "Güvenlik ve Sağlık",
+   "question_text": "Kampüste kendimi güvende hissederim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 926.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 926.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 926.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 926.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 926.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 76,
+   "page_no": 2,
+   "question_code": "21.2",
+   "excel_col": 77,
+   "excel_col_letter": "BY",
+   "num_options": 5,
+   "category": "Güvenlik ve Sağlık",
+   "question_text": "Güvenlik görevlilerine kolayca ulaşabilirim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 945.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 945.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 945.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 945.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 945.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 77,
+   "page_no": 2,
+   "question_code": "21.3",
+   "excel_col": 78,
+   "excel_col_letter": "BZ",
+   "num_options": 5,
+   "category": "Güvenlik ve Sağlık",
+   "question_text": "Sağlık merkezinden zamanında hizmet alabilirim.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 963.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 963.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 963.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 963.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 963.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 78,
+   "page_no": 2,
+   "question_code": "21.4",
+   "excel_col": 79,
+   "excel_col_letter": "CA",
+   "num_options": 5,
+   "category": "Güvenlik ve Sağlık",
+   "question_text": "Psikolojik danışmanlık hizmetlerinden haberdarım.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 982.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 982.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 982.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 982.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 982.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 79,
+   "page_no": 2,
+   "question_code": "21.5",
+   "excel_col": 80,
+   "excel_col_letter": "CB",
+   "num_options": 5,
+   "category": "Güvenlik ve Sağlık",
+   "question_text": "Acil durum prosedürleri açıkça duyurulur.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1000.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1000.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1000.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1000.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1000.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 80,
+   "page_no": 2,
+   "question_code": "22.1",
+   "excel_col": 81,
+   "excel_col_letter": "CC",
+   "num_options": 5,
+   "category": "Sürdürülebilirlik",
+   "question_text": "Kampüste geri dönüşüm kutuları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1056.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1056.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1056.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1056.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1056.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 81,
+   "page_no": 2,
+   "question_code": "22.2",
+   "excel_col": 82,
+   "excel_col_letter": "CD",
+   "num_options": 5,
+   "category": "Sürdürülebilirlik",
+   "question_text": "Üniversite enerji tasarrufuna önem verir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1074.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1074.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1074.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1074.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1074.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 82,
+   "page_no": 2,
+   "question_code": "22.3",
+   "excel_col": 83,
+   "excel_col_letter": "CE",
+   "num_options": 5,
+   "category": "Sürdürülebilirlik",
+   "question_text": "Tek kullanımlık plastik kullanımı azaltılmaktadır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1093.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1093.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1093.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1093.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1093.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 83,
+   "page_no": 2,
+   "question_code": "22.4",
+   "excel_col": 84,
+   "excel_col_letter": "CF",
+   "num_options": 5,
+   "category": "Sürdürülebilirlik",
+   "question_text": "Sürdürülebilirlik etkinlikleri düzenlenir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1111.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1111.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1111.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1111.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1111.75,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 84,
+   "page_no": 2,
+   "question_code": "22.5",
+   "excel_col": 85,
+   "excel_col_letter": "CG",
+   "num_options": 5,
+   "category": "Sürdürülebilirlik",
+   "question_text": "Kampüste su sebilleri yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1130.25,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1130.25,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1130.25,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1130.25,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1130.25,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 85,
+   "page_no": 2,
+   "question_code": "23",
+   "excel_col": 86,
+   "excel_col_letter": "CH",
+   "num_options": 5,
+   "category": "Genel Memnuniyet",
+   "question_text": "Kampüs yaşamından genel memnuniyet düzeyiniz nedir?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1185.75,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1185.75,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1185.75,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1185.75,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1185.75,
+     "r": 8.0
+    }
+   ]
+  }
+ ]
+}

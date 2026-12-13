@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Opticxel",
+    "slug": "opticxel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Anket sayfalarını taramak için kamera erişimi gereklidir."
+      },
+      "bundleIdentifier": "com.opticxel.app"
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "package": "com.opticxel.app"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Anket sayfalarını taramak için kameranıza erişim izni verin."
+        }
+      ],
+      "expo-asset"
+    ],
+    "web": {
+      "name": "Opticxel",
+      "shortName": "Opticxel",
+      "description": "Basılı anketleri tarayıp Excel'e aktaran OMR uygulaması",
+      "themeColor": "#0F172A"
+    }
+  }
+}

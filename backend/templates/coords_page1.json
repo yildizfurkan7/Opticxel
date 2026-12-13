@@ -1,0 +1,1699 @@
+{
+ "page_no": 1,
+ "template_width": 960,
+ "template_height": 1280,
+ "questions": [
+  {
+   "question_index": 1,
+   "page_no": 1,
+   "question_code": "1",
+   "excel_col": 2,
+   "excel_col_letter": "B",
+   "num_options": 3,
+   "category": "Öğrenci Profili",
+   "question_text": "Cinsiyetiniz",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 210.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 210.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 210.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 2,
+   "page_no": 1,
+   "question_code": "2",
+   "excel_col": 3,
+   "excel_col_letter": "C",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Yaşınız",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 235.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 235.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 235.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 235.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 235.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 3,
+   "page_no": 1,
+   "question_code": "3",
+   "excel_col": 4,
+   "excel_col_letter": "D",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Sınıfınız",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 260.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 260.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 260.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 260.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 260.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 4,
+   "page_no": 1,
+   "question_code": "4",
+   "excel_col": 5,
+   "excel_col_letter": "E",
+   "num_options": 6,
+   "category": "Öğrenci Profili",
+   "question_text": "Öğrenim alanınız",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 285.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 285.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 285.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 285.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 285.5,
+     "r": 8.0
+    },
+    {
+     "option": 6,
+     "x": 832,
+     "y": 285.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 5,
+   "page_no": 1,
+   "question_code": "5",
+   "excel_col": 6,
+   "excel_col_letter": "F",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Nerede kalıyorsunuz?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 310.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 310.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 310.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 310.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 310.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 6,
+   "page_no": 1,
+   "question_code": "6",
+   "excel_col": 7,
+   "excel_col_letter": "G",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Kampüse nasıl ulaşıyorsunuz?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 335.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 335.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 335.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 335.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 335.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 7,
+   "page_no": 1,
+   "question_code": "7",
+   "excel_col": 8,
+   "excel_col_letter": "H",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Kampüse ulaşım süreniz",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 360.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 360.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 360.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 360.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 360.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 8,
+   "page_no": 1,
+   "question_code": "8",
+   "excel_col": 9,
+   "excel_col_letter": "I",
+   "num_options": 4,
+   "category": "Öğrenci Profili",
+   "question_text": "Haftada kaç gün kampüstesiniz?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 385.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 385.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 385.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 385.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 9,
+   "page_no": 1,
+   "question_code": "9",
+   "excel_col": 10,
+   "excel_col_letter": "J",
+   "num_options": 3,
+   "category": "Öğrenci Profili",
+   "question_text": "Bir işte çalışıyor musunuz?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 410.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 410.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 410.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 10,
+   "page_no": 1,
+   "question_code": "10",
+   "excel_col": 11,
+   "excel_col_letter": "K",
+   "num_options": 4,
+   "category": "Öğrenci Profili",
+   "question_text": "Kaç öğrenci kulübüne üyesiniz?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 435.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 435.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 435.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 435.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 11,
+   "page_no": 1,
+   "question_code": "11",
+   "excel_col": 12,
+   "excel_col_letter": "L",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Aylık harcamanız (TL)",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 460.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 460.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 460.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 460.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 460.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 12,
+   "page_no": 1,
+   "question_code": "12",
+   "excel_col": 13,
+   "excel_col_letter": "M",
+   "num_options": 5,
+   "category": "Öğrenci Profili",
+   "question_text": "Günde kampüste kaç saat geçiriyorsunuz?",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 372,
+     "y": 485.5,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 464,
+     "y": 485.5,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 556,
+     "y": 485.5,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 648,
+     "y": 485.5,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 740,
+     "y": 485.5,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 13,
+   "page_no": 1,
+   "question_code": "13.1",
+   "excel_col": 14,
+   "excel_col_letter": "N",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Kütüphane",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 550.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 550.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 550.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 550.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 550.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 14,
+   "page_no": 1,
+   "question_code": "13.2",
+   "excel_col": 15,
+   "excel_col_letter": "O",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Yemekhane",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 570.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 570.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 570.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 570.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 570.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 15,
+   "page_no": 1,
+   "question_code": "13.3",
+   "excel_col": 16,
+   "excel_col_letter": "P",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Kantin ve kafeler",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 590.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 590.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 590.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 590.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 590.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 16,
+   "page_no": 1,
+   "question_code": "13.4",
+   "excel_col": 17,
+   "excel_col_letter": "Q",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Spor tesisleri",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 610.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 610.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 610.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 610.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 610.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 17,
+   "page_no": 1,
+   "question_code": "13.5",
+   "excel_col": 18,
+   "excel_col_letter": "R",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Kampüs içi ring servisi",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 630.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 630.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 630.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 630.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 630.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 18,
+   "page_no": 1,
+   "question_code": "13.6",
+   "excel_col": 19,
+   "excel_col_letter": "S",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Bilgisayar laboratuvarları",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 650.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 650.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 650.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 650.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 650.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 19,
+   "page_no": 1,
+   "question_code": "13.7",
+   "excel_col": 20,
+   "excel_col_letter": "T",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Grup çalışma alanları",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 670.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 670.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 670.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 670.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 670.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 20,
+   "page_no": 1,
+   "question_code": "13.8",
+   "excel_col": 21,
+   "excel_col_letter": "U",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Sağlık merkezi",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 690.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 690.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 690.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 690.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 690.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 21,
+   "page_no": 1,
+   "question_code": "13.9",
+   "excel_col": 22,
+   "excel_col_letter": "V",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Kültür-sanat etkinlikleri",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 710.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 710.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 710.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 710.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 710.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 22,
+   "page_no": 1,
+   "question_code": "13.10",
+   "excel_col": 23,
+   "excel_col_letter": "W",
+   "num_options": 5,
+   "category": "Olanakların Kullanım Sıklığı",
+   "question_text": "Kampüs Wi-Fi ağı",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 730.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 730.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 730.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 730.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 730.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 23,
+   "page_no": 1,
+   "question_code": "14.1",
+   "excel_col": 24,
+   "excel_col_letter": "X",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Derslikler temiz ve bakımlıdır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 787.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 787.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 787.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 787.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 787.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 24,
+   "page_no": 1,
+   "question_code": "14.2",
+   "excel_col": 25,
+   "excel_col_letter": "Y",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Derslik sayısı ve kapasitesi yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 807.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 807.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 807.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 807.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 807.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 25,
+   "page_no": 1,
+   "question_code": "14.3",
+   "excel_col": 26,
+   "excel_col_letter": "Z",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Kampüs içindeki yönlendirme tabelaları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 827.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 827.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 827.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 827.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 827.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 26,
+   "page_no": 1,
+   "question_code": "14.4",
+   "excel_col": 27,
+   "excel_col_letter": "AA",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Yeşil alanlar ve dinlenme alanları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 847.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 847.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 847.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 847.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 847.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 27,
+   "page_no": 1,
+   "question_code": "14.5",
+   "excel_col": 28,
+   "excel_col_letter": "AB",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Kampüs engelli öğrenciler için erişilebilirdir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 867.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 867.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 867.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 867.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 867.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 28,
+   "page_no": 1,
+   "question_code": "14.6",
+   "excel_col": 29,
+   "excel_col_letter": "AC",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Tuvaletler ve ortak alanlar temizdir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 887.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 887.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 887.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 887.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 887.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 29,
+   "page_no": 1,
+   "question_code": "14.7",
+   "excel_col": 30,
+   "excel_col_letter": "AD",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Priz ve şarj noktaları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 907.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 907.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 907.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 907.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 907.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 30,
+   "page_no": 1,
+   "question_code": "14.8",
+   "excel_col": 31,
+   "excel_col_letter": "AE",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Kampüs Wi-Fi bağlantısı hızlı ve kesintisizdir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 927.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 927.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 927.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 927.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 927.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 31,
+   "page_no": 1,
+   "question_code": "14.9",
+   "excel_col": 32,
+   "excel_col_letter": "AF",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Açık hava oturma alanları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 947.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 947.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 947.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 947.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 947.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 32,
+   "page_no": 1,
+   "question_code": "14.10",
+   "excel_col": 33,
+   "excel_col_letter": "AG",
+   "num_options": 5,
+   "category": "Kampüs Olanakları",
+   "question_text": "Kampüs genelinde aydınlatma yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 967.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 967.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 967.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 967.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 967.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 33,
+   "page_no": 1,
+   "question_code": "15.1",
+   "excel_col": 34,
+   "excel_col_letter": "AH",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Kampüse ulaşım kolaydır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1024.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1024.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1024.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1024.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1024.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 34,
+   "page_no": 1,
+   "question_code": "15.2",
+   "excel_col": 35,
+   "excel_col_letter": "AI",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Toplu taşıma seferleri yeterli sıklıktadır.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1044.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1044.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1044.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1044.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1044.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 35,
+   "page_no": 1,
+   "question_code": "15.3",
+   "excel_col": 36,
+   "excel_col_letter": "AJ",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Toplu taşıma ücretleri makuldür.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1064.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1064.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1064.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1064.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1064.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 36,
+   "page_no": 1,
+   "question_code": "15.4",
+   "excel_col": 37,
+   "excel_col_letter": "AK",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Ders saatleri ulaşım saatleriyle uyumludur.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1084.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1084.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1084.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1084.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1084.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 37,
+   "page_no": 1,
+   "question_code": "15.5",
+   "excel_col": 38,
+   "excel_col_letter": "AL",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Kampüs içi ring servisleri düzenlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1104.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1104.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1104.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1104.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1104.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 38,
+   "page_no": 1,
+   "question_code": "15.6",
+   "excel_col": 39,
+   "excel_col_letter": "AM",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Bisiklet yolları ve park alanları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1124.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1124.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1124.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1124.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1124.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 39,
+   "page_no": 1,
+   "question_code": "15.7",
+   "excel_col": 40,
+   "excel_col_letter": "AN",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Otopark imkânları yeterlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1144.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1144.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1144.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1144.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1144.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 40,
+   "page_no": 1,
+   "question_code": "15.8",
+   "excel_col": 41,
+   "excel_col_letter": "AO",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Akşam saatlerinde kampüsten ayrılmak güvenlidir.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1164.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1164.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1164.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1164.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1164.0,
+     "r": 8.0
+    }
+   ]
+  },
+  {
+   "question_index": 41,
+   "page_no": 1,
+   "question_code": "15.9",
+   "excel_col": 42,
+   "excel_col_letter": "AP",
+   "num_options": 5,
+   "category": "Ulaşım ve Erişim",
+   "question_text": "Kötü hava koşullarında ulaşım aksamaz.",
+   "bubbles": [
+    {
+     "option": 1,
+     "x": 690,
+     "y": 1184.0,
+     "r": 8.0
+    },
+    {
+     "option": 2,
+     "x": 740,
+     "y": 1184.0,
+     "r": 8.0
+    },
+    {
+     "option": 3,
+     "x": 790,
+     "y": 1184.0,
+     "r": 8.0
+    },
+    {
+     "option": 4,
+     "x": 840,
+     "y": 1184.0,
+     "r": 8.0
+    },
+    {
+     "option": 5,
+     "x": 890,
+     "y": 1184.0,
+     "r": 8.0
+    }
+   ]
+  }
+ ]
+}

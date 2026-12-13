@@ -1,0 +1,1 @@
+"""Opticxel FastAPI application package."""
